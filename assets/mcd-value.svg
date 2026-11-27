@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">mcd-value</title>
+  <desc id="desc">A McDonald's MCP ordering advisor that finds the cheapest plan across real menus and coupons.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1118"/>
+      <stop offset="1" stop-color="#15120E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(548 66) rotate(90) scale(190)">
+      <stop stop-color="#FFA657" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#FFA657" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="319" rx="20" fill="url(#bg)" stroke="#202B37"/>
+  <rect width="640" height="320" rx="20" fill="url(#glow)"/>
+
+  <rect x="36" y="32" width="92" height="24" rx="12" fill="#FFA657" fill-opacity="0.08" stroke="#FFA657" stroke-opacity="0.32"/>
+  <text x="82" y="48" text-anchor="middle" fill="#FFA657" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">PYTHON</text>
+
+  <text x="36" y="116" fill="#E6EDF3" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-2">mcd-value</text>
+  <text x="36" y="158" fill="#9DA7B3" font-family="Helvetica Neue, Arial, sans-serif" font-size="18">Real menus, every combo, and</text>
+  <text x="36" y="184" fill="#9DA7B3" font-family="Helvetica Neue, Arial, sans-serif" font-size="18">coupons — one cheapest plan.</text>
+
+  <text x="36" y="284" fill="#66717F" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12">github.com/pandasir/mcd-value</text>
+  <circle cx="592" cy="279" r="18" fill="#FFA657" fill-opacity="0.09" stroke="#FFA657" stroke-opacity="0.28"/>
+  <path d="M586 279H598M593 274L598 279L593 284" stroke="#FFA657" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g transform="translate(436 44)">
+    <text x="60" y="172" fill="#FFA657" fill-opacity="0.07" font-family="Helvetica Neue, Arial, sans-serif" font-size="150" font-weight="800">¥</text>
+    <rect x="34" y="12" width="140" height="212" rx="10" fill="#0A1016" stroke="#2B302F"/>
+    <path d="M52 222H156" stroke="#3A3F3D" stroke-dasharray="3 5"/>
+    <text x="52" y="44" fill="#6F7975" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4">ORDER / BEST</text>
+    <path d="M52 59H156" stroke="#252C2B"/>
+    <text x="52" y="84" fill="#AAB3AF" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">burger</text>
+    <text x="154" y="84" text-anchor="end" fill="#7B8581" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">¥15.5</text>
+    <text x="52" y="107" fill="#AAB3AF" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">fries</text>
+    <text x="154" y="107" text-anchor="end" fill="#7B8581" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">¥8.0</text>
+    <text x="52" y="130" fill="#AAB3AF" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">coupon</text>
+    <text x="154" y="130" text-anchor="end" fill="#7EE787" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9">-¥5.0</text>
+    <path d="M52 146H156" stroke="#252C2B"/>
+    <text x="52" y="176" fill="#6F7975" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="8" letter-spacing="1.2">TOTAL</text>
+    <text x="52" y="205" fill="#FFA657" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="27" font-weight="700">¥18.5</text>
+
+    <circle cx="158" cy="22" r="24" fill="#FFA657" fill-opacity="0.12" stroke="#FFA657" stroke-opacity="0.42"/>
+    <text x="158" y="27" text-anchor="middle" fill="#FFA657" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700">MIN</text>
+  </g>
+</svg>
