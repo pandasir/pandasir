@@ -48,10 +48,6 @@ I like software that starts instantly, explains itself, and gets out of the way.
   </tr>
 </table>
 
-## `$ git log --graph`
-
-<img src="assets/contributions.svg" width="100%" alt="pandasir's GitHub contribution heatmap for the last 12 months">
-
 ## `$ contact`
 
 GitHub is the best place to find me: [@pandasir](https://github.com/pandasir).
